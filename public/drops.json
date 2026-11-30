@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T15:30:57.645Z",
+  "generatedAt": "2026-11-30T19:07:49.470Z",
   "source": {
     "name": "poewiki.net",
     "url": "https://www.poewiki.net/",
@@ -1162,26 +1162,26 @@
           "sourceUrl": "https://www.poewiki.net/wiki/Atziri",
           "sections": [
             {
-              "title": "Drops",
+              "title": "Guaranteed Unique",
               "rows": [
                 {
                   "name": "Atziri's Promise",
                   "chance": "48%",
-                  "type": "other",
+                  "type": "unique",
                   "iconUrl": "https://www.poewiki.net/images/1/13/Atziri%27s_Promise_inventory_icon.png",
                   "children": []
                 },
                 {
                   "name": "Triumvirate Authority",
                   "chance": "18%",
-                  "type": "other",
+                  "type": "unique",
                   "iconUrl": "https://www.poewiki.net/images/2/22/Triumvirate_Authority_inventory_icon.png",
                   "children": []
                 },
                 {
                   "name": "Atziri's Step",
                   "chance": "15%",
-                  "type": "other",
+                  "type": "unique",
                   "iconUrl": "https://www.poewiki.net/images/3/35/Atziri%27s_Step_inventory_icon.png",
                   "children": []
                 },
@@ -1195,22 +1195,28 @@
                 {
                   "name": "Doryani's Catalyst",
                   "chance": "3%",
-                  "type": "other",
+                  "type": "unique",
                   "iconUrl": "https://www.poewiki.net/images/7/77/Doryani%27s_Catalyst_inventory_icon.png",
                   "children": []
                 },
                 {
                   "name": "Pledge of Hands",
-                  "chance": "~0.5%",
-                  "type": "other",
+                  "chance": "~1%",
+                  "type": "unique",
                   "iconUrl": "https://www.poewiki.net/images/b/bb/Pledge_of_Hands_inventory_icon.png",
                   "children": []
-                },
+                }
+              ]
+            },
+            {
+              "title": "Soul Core (area level 80+)",
+              "rows": [
                 {
                   "name": "Soul Core of Instability",
                   "chance": null,
                   "type": "other",
                   "iconUrl": "https://www.poewiki.net/images/0/08/Soul_Core_of_Instability_inventory_icon.png",
+                  "note": "base ~3%",
                   "children": []
                 },
                 {
@@ -1218,6 +1224,7 @@
                   "chance": null,
                   "type": "other",
                   "iconUrl": "https://www.poewiki.net/images/a/a3/Soul_Core_of_Might_inventory_icon.png",
+                  "note": "base ~1%",
                   "children": []
                 },
                 {
@@ -1225,6 +1232,7 @@
                   "chance": null,
                   "type": "other",
                   "iconUrl": "https://www.poewiki.net/images/e/ec/Soul_Core_of_Finesse_inventory_icon.png",
+                  "note": "base ~1%",
                   "children": []
                 },
                 {
@@ -1232,125 +1240,27 @@
                   "chance": null,
                   "type": "other",
                   "iconUrl": "https://www.poewiki.net/images/3/31/Soul_Core_of_Intellect_inventory_icon.png",
+                  "note": "base ~1%",
                   "children": []
-                },
-                {
-                  "name": "Sacrificial Garb",
-                  "chance": null,
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/7/7b/Sacrificial_Garb_inventory_icon.png",
-                  "children": []
-                },
+                }
+              ]
+            },
+            {
+              "title": "Encounter-specific drops",
+              "rows": [
                 {
                   "name": "Royal Visage",
                   "chance": null,
                   "type": "other",
                   "iconUrl": "https://www.poewiki.net/images/a/a0/Mortal_Set_inventory_icon.png",
-                  "note": "Area level 81+",
-                  "children": []
-                },
-                {
-                  "name": "Chasing Risk",
-                  "chance": null,
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/6/68/Divination_card_inventory_icon.png",
+                  "note": "80%, Area level 81+",
                   "children": []
                 }
               ]
-            }
-          ]
-        },
-        {
-          "id": "uber-atziri",
-          "label": "Uber Atziri",
-          "sourceUrl": "https://www.poewiki.net/wiki/Atziri",
-          "sections": [
+            },
             {
-              "title": "Drops",
+              "title": "Additional drops",
               "rows": [
-                {
-                  "name": "Atziri's Splendour",
-                  "chance": null,
-                  "type": "other",
-                  "note": "42%pre-3.30",
-                  "children": []
-                },
-                {
-                  "name": "The Vertex",
-                  "chance": null,
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/d/d6/The_Vertex_inventory_icon.png",
-                  "note": "40%pre-3.30",
-                  "children": []
-                },
-                {
-                  "name": "Triumvirate Authority",
-                  "chance": null,
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/2/22/Triumvirate_Authority_inventory_icon.png",
-                  "note": "5%pre-3.30",
-                  "children": []
-                },
-                {
-                  "name": "Atziri's Reflection",
-                  "chance": null,
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/5/50/Atziri%27s_Reflection_inventory_icon.png",
-                  "note": "4%pre-3.30",
-                  "children": []
-                },
-                {
-                  "name": "Atziri's Disfavour",
-                  "chance": null,
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/d/da/Atziri%27s_Disfavour_inventory_icon.png",
-                  "note": "2%pre-3.30",
-                  "children": []
-                },
-                {
-                  "name": "Atziri's Rule",
-                  "chance": null,
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/a/a8/Atziri%27s_Rule_inventory_icon.png",
-                  "note": "1%pre-3.30",
-                  "children": []
-                },
-                {
-                  "name": "Atziri's Acuity",
-                  "chance": null,
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/b/bc/Atziri%27s_Acuity_inventory_icon.png",
-                  "note": "6%pre-3.30",
-                  "children": []
-                },
-                {
-                  "name": "Soul Core of Instability",
-                  "chance": "~25%",
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/0/08/Soul_Core_of_Instability_inventory_icon.png",
-                  "children": []
-                },
-                {
-                  "name": "Soul Core of Might",
-                  "chance": "~8%",
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/a/a3/Soul_Core_of_Might_inventory_icon.png",
-                  "children": []
-                },
-                {
-                  "name": "Soul Core of Finesse",
-                  "chance": "~8%",
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/e/ec/Soul_Core_of_Finesse_inventory_icon.png",
-                  "children": []
-                },
-                {
-                  "name": "Soul Core of Intellect",
-                  "chance": "~8%",
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/3/31/Soul_Core_of_Intellect_inventory_icon.png",
-                  "children": []
-                },
                 {
                   "name": "Sacrificial Garb",
                   "chance": "~15%",
@@ -1358,6 +1268,116 @@
                   "iconUrl": "https://www.poewiki.net/images/7/7b/Sacrificial_Garb_inventory_icon.png",
                   "children": []
                 },
+                {
+                  "name": "Chasing Risk",
+                  "chance": null,
+                  "type": "other",
+                  "iconUrl": "https://www.poewiki.net/images/6/68/Divination_card_inventory_icon.png",
+                  "note": "?%",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "uber-atziri-area-level-84",
+          "label": "Uber Atziri (Area Level 84)",
+          "sourceUrl": "https://www.poewiki.net/wiki/Atziri",
+          "sections": [
+            {
+              "title": "Guaranteed Unique",
+              "rows": [
+                {
+                  "name": "Atziri's Splendour",
+                  "chance": "~55%",
+                  "type": "unique",
+                  "children": []
+                },
+                {
+                  "name": "The Vertex",
+                  "chance": "~33%",
+                  "type": "unique",
+                  "iconUrl": "https://www.poewiki.net/images/d/d6/The_Vertex_inventory_icon.png",
+                  "children": []
+                },
+                {
+                  "name": "Atziri's Disfavour",
+                  "chance": "~4%",
+                  "type": "unique",
+                  "iconUrl": "https://www.poewiki.net/images/d/da/Atziri%27s_Disfavour_inventory_icon.png",
+                  "children": []
+                },
+                {
+                  "name": "Triumvirate Authority",
+                  "chance": "~2.5%",
+                  "type": "unique",
+                  "iconUrl": "https://www.poewiki.net/images/2/22/Triumvirate_Authority_inventory_icon.png",
+                  "children": []
+                },
+                {
+                  "name": "Atziri's Reflection",
+                  "chance": "~2.5%",
+                  "type": "unique",
+                  "iconUrl": "https://www.poewiki.net/images/5/50/Atziri%27s_Reflection_inventory_icon.png",
+                  "children": []
+                },
+                {
+                  "name": "Atziri's Rule",
+                  "chance": "~2.5%",
+                  "type": "unique",
+                  "iconUrl": "https://www.poewiki.net/images/a/a8/Atziri%27s_Rule_inventory_icon.png",
+                  "children": []
+                },
+                {
+                  "name": "Atziri's Acuity",
+                  "chance": "<1%",
+                  "type": "unique",
+                  "iconUrl": "https://www.poewiki.net/images/b/bc/Atziri%27s_Acuity_inventory_icon.png",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Soul Core (area level 80+)",
+              "rows": [
+                {
+                  "name": "Soul Core of Instability",
+                  "chance": null,
+                  "type": "other",
+                  "iconUrl": "https://www.poewiki.net/images/0/08/Soul_Core_of_Instability_inventory_icon.png",
+                  "note": "base ~7%",
+                  "children": []
+                },
+                {
+                  "name": "Soul Core of Might",
+                  "chance": null,
+                  "type": "other",
+                  "iconUrl": "https://www.poewiki.net/images/a/a3/Soul_Core_of_Might_inventory_icon.png",
+                  "note": "base 2%",
+                  "children": []
+                },
+                {
+                  "name": "Soul Core of Finesse",
+                  "chance": null,
+                  "type": "other",
+                  "iconUrl": "https://www.poewiki.net/images/e/ec/Soul_Core_of_Finesse_inventory_icon.png",
+                  "note": "base 2%",
+                  "children": []
+                },
+                {
+                  "name": "Soul Core of Intellect",
+                  "chance": null,
+                  "type": "other",
+                  "iconUrl": "https://www.poewiki.net/images/3/31/Soul_Core_of_Intellect_inventory_icon.png",
+                  "note": "base 2%",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Encounter-specific drops",
+              "rows": [
                 {
                   "name": "Beauty",
                   "chance": "~15%",
@@ -1374,16 +1394,9 @@
                 },
                 {
                   "name": "Greater Spell Echo Support",
-                  "chance": "5%",
+                  "chance": "8%",
                   "type": "gem",
                   "iconUrl": "https://www.poewiki.net/images/4/47/Greater_Spell_Echo_Support_inventory_icon.png",
-                  "children": []
-                },
-                {
-                  "name": "Triskaidekaphobia",
-                  "chance": "20%",
-                  "type": "other",
-                  "iconUrl": "https://www.poewiki.net/images/6/68/Divination_card_inventory_icon.png",
                   "children": []
                 },
                 {
@@ -1394,10 +1407,31 @@
                   "children": []
                 },
                 {
+                  "name": "Triskaidekaphobia",
+                  "chance": null,
+                  "type": "other",
+                  "iconUrl": "https://www.poewiki.net/images/6/68/Divination_card_inventory_icon.png",
+                  "note": "Triskaidekaphobia (20%)[confirmation needed because of changes in 3.30]",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "title": "Additional drops",
+              "rows": [
+                {
+                  "name": "Sacrificial Garb",
+                  "chance": "~15%",
+                  "type": "other",
+                  "iconUrl": "https://www.poewiki.net/images/7/7b/Sacrificial_Garb_inventory_icon.png",
+                  "children": []
+                },
+                {
                   "name": "Chasing Risk",
                   "chance": null,
                   "type": "other",
                   "iconUrl": "https://www.poewiki.net/images/6/68/Divination_card_inventory_icon.png",
+                  "note": "?%",
                   "children": []
                 }
               ]
