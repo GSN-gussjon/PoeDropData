@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T14:49:24.471Z",
+  "generatedAt": "2026-12-05T15:35:44.168Z",
   "source": {
     "name": "poewiki.net",
     "url": "https://www.poewiki.net/",
@@ -2611,38 +2611,43 @@
               "title": "Guaranteed Unique",
               "rows": [
                 {
-                  "name": "Nebulis",
-                  "chance": "34%",
+                  "name": "Mask of the Tribunal",
+                  "chance": null,
                   "type": "unique",
-                  "iconUrl": "https://www.poewiki.net/images/f/f9/Nebulis_inventory_icon.png",
+                  "iconUrl": "https://www.poewiki.net/images/2/2a/Mask_of_the_Tribunal_inventory_icon.png",
+                  "note": "45%3.30, 34%3.28",
                   "children": []
                 },
                 {
-                  "name": "Mask of the Tribunal",
-                  "chance": "34%",
+                  "name": "Nebulis",
+                  "chance": null,
                   "type": "unique",
-                  "iconUrl": "https://www.poewiki.net/images/2/2a/Mask_of_the_Tribunal_inventory_icon.png",
+                  "iconUrl": "https://www.poewiki.net/images/f/f9/Nebulis_inventory_icon.png",
+                  "note": "30%3.30, 34%3.28",
                   "children": []
                 },
                 {
                   "name": "Circle of Ambition",
-                  "chance": "19%",
+                  "chance": null,
                   "type": "unique",
                   "iconUrl": "https://www.poewiki.net/images/5/55/Circle_of_Ambition_inventory_icon.png",
-                  "children": []
-                },
-                {
-                  "name": "The Apostate",
-                  "chance": "8%",
-                  "type": "unique",
-                  "iconUrl": "https://www.poewiki.net/images/a/a2/The_Apostate_inventory_icon.png",
+                  "note": "15%3.30, 19%3.28",
                   "children": []
                 },
                 {
                   "name": "Rational Doctrine",
-                  "chance": "5%",
+                  "chance": null,
                   "type": "unique",
                   "iconUrl": "https://www.poewiki.net/images/1/17/Rational_Doctrine_inventory_icon.png",
+                  "note": "8%3.30, 5%3.28",
+                  "children": []
+                },
+                {
+                  "name": "The Apostate",
+                  "chance": null,
+                  "type": "unique",
+                  "iconUrl": "https://www.poewiki.net/images/a/a2/The_Apostate_inventory_icon.png",
+                  "note": "3%3.30, 8%3.28",
                   "children": []
                 }
               ]
