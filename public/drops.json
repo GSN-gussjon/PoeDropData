@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T12:00:10.483Z",
+  "generatedAt": "2026-12-20T12:10:26.533Z",
   "source": {
     "name": "poewiki.net",
     "url": "https://www.poewiki.net/",
@@ -1269,6 +1269,14 @@
                   "children": []
                 },
                 {
+                  "name": "The Price of Protection",
+                  "chance": null,
+                  "type": "other",
+                  "iconUrl": "https://www.poewiki.net/images/6/68/Divination_card_inventory_icon.png",
+                  "note": "?%, Area level 81+",
+                  "children": []
+                },
+                {
                   "name": "Chasing Risk",
                   "chance": null,
                   "type": "other",
@@ -1424,6 +1432,14 @@
                   "chance": "~15%",
                   "type": "other",
                   "iconUrl": "https://www.poewiki.net/images/7/7b/Sacrificial_Garb_inventory_icon.png",
+                  "children": []
+                },
+                {
+                  "name": "The Price of Protection",
+                  "chance": null,
+                  "type": "other",
+                  "iconUrl": "https://www.poewiki.net/images/6/68/Divination_card_inventory_icon.png",
+                  "note": "?%, Area level 81+",
                   "children": []
                 },
                 {
