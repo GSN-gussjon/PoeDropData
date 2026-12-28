@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T13:11:53.498Z",
+  "generatedAt": "2026-12-28T16:33:18.369Z",
   "league": "Covens",
   "source": {
     "name": "poe.ninja",
@@ -8,55 +8,55 @@
   },
   "prices": {
     "the golden charlatan": {
-      "chaos": 15211,
-      "divine": 76.4,
+      "chaos": 13293,
+      "divine": 69.2,
       "variant": null,
       "source": "UniqueWeapon"
     },
-    "voidforge": {
-      "chaos": 995.5,
-      "divine": 5,
+    "wing of the wyvern": {
+      "chaos": 44.8,
+      "divine": 0.23,
       "variant": null,
       "source": "UniqueWeapon"
     },
     "echoforge": {
-      "chaos": 398.2,
+      "chaos": 384.2,
       "divine": 2,
       "variant": null,
       "source": "UniqueWeapon"
     },
     "festering resentment": {
-      "chaos": 2628,
-      "divine": 13.2,
+      "chaos": 1921,
+      "divine": 10,
       "variant": null,
       "source": "UniqueWeapon"
     },
-    "wing of the wyvern": {
-      "chaos": 34.2,
-      "divine": 0.17,
+    "voidforge": {
+      "chaos": 1037,
+      "divine": 5.4,
       "variant": null,
       "source": "UniqueWeapon"
     },
     "starforge": {
-      "chaos": 641.2,
-      "divine": 3.22,
-      "variant": null,
-      "source": "UniqueWeapon"
-    },
-    "atziri's disfavour": {
-      "chaos": 398.2,
-      "divine": 2,
+      "chaos": 576.3,
+      "divine": 3,
       "variant": null,
       "source": "UniqueWeapon"
     },
     "starcaller": {
       "chaos": 40,
-      "divine": 0.2,
+      "divine": 0.21,
+      "variant": null,
+      "source": "UniqueWeapon"
+    },
+    "atziri's disfavour": {
+      "chaos": 384.2,
+      "divine": 2,
       "variant": null,
       "source": "UniqueWeapon"
     },
     "the saviour": {
-      "chaos": 597.3,
+      "chaos": 576.3,
       "divine": 3,
       "variant": null,
       "source": "UniqueWeapon"
@@ -68,14 +68,14 @@
       "source": "UniqueWeapon"
     },
     "the annihilating light": {
-      "chaos": 5,
+      "chaos": 5.5,
       "divine": 0.03,
       "variant": null,
       "source": "UniqueWeapon"
     },
     "legacy of the rose": {
-      "chaos": 45.4,
-      "divine": 0.23,
+      "chaos": 50,
+      "divine": 0.26,
       "variant": null,
       "source": "UniqueWeapon"
     },
@@ -97,32 +97,38 @@
       "variant": null,
       "source": "UniqueWeapon"
     },
-    "nebulis": {
-      "chaos": 32.5,
-      "divine": 0.16,
-      "variant": null,
-      "source": "UniqueWeapon"
-    },
     "grace of the goddess": {
-      "chaos": 21.6,
-      "divine": 0.11,
+      "chaos": 29,
+      "divine": 0.15,
       "variant": null,
       "source": "UniqueWeapon"
     },
-    "disintegrator": {
+    "nebulis": {
       "chaos": 20,
       "divine": 0.1,
       "variant": null,
       "source": "UniqueWeapon"
     },
+    "disintegrator": {
+      "chaos": 18,
+      "divine": 0.09,
+      "variant": null,
+      "source": "UniqueWeapon"
+    },
     "shimmeron": {
-      "chaos": 10,
+      "chaos": 9.2,
       "divine": 0.05,
       "variant": null,
       "source": "UniqueWeapon"
     },
+    "doryani's catalyst": {
+      "chaos": 5.5,
+      "divine": 0.03,
+      "variant": null,
+      "source": "UniqueWeapon"
+    },
     "atziri's rule": {
-      "chaos": 5,
+      "chaos": 4.9,
       "divine": 0.03,
       "variant": null,
       "source": "UniqueWeapon"
@@ -133,12 +139,6 @@
       "variant": null,
       "source": "UniqueWeapon"
     },
-    "doryani's catalyst": {
-      "chaos": 1,
-      "divine": 0.01,
-      "variant": null,
-      "source": "UniqueWeapon"
-    },
     "cerberus limb": {
       "chaos": 1,
       "divine": 0.01,
@@ -146,150 +146,144 @@
       "source": "UniqueWeapon"
     },
     "crown of the tyrant": {
-      "chaos": 6929,
-      "divine": 34.8,
+      "chaos": 5955,
+      "divine": 31,
       "variant": null,
       "source": "UniqueArmour"
     },
     "the apostate": {
-      "chaos": 3385,
+      "chaos": 3266,
       "divine": 17,
       "variant": null,
       "source": "UniqueArmour"
     },
     "the unblinking eye": {
-      "chaos": 1593,
-      "divine": 8,
+      "chaos": 2209,
+      "divine": 11.5,
       "variant": null,
       "source": "UniqueArmour"
     },
     "doppelganger guise": {
-      "chaos": 597.3,
+      "chaos": 576.3,
       "divine": 3,
-      "variant": null,
-      "source": "UniqueArmour"
-    },
-    "garb of the ephemeral": {
-      "chaos": 398.2,
-      "divine": 2,
       "variant": null,
       "source": "UniqueArmour"
     },
     "the celestial brace": {
-      "chaos": 597.3,
-      "divine": 3,
+      "chaos": 960.5,
+      "divine": 5,
       "variant": null,
       "source": "UniqueArmour"
     },
     "mantle of dreams": {
-      "chaos": 20,
-      "divine": 0.1,
+      "chaos": 15.4,
+      "divine": 0.08,
       "variant": null,
       "source": "UniqueArmour"
     },
-    "atziri's acuity": {
-      "chaos": 398.2,
+    "garb of the ephemeral": {
+      "chaos": 384.2,
       "divine": 2,
       "variant": null,
       "source": "UniqueArmour"
     },
     "the eternity shroud": {
-      "chaos": 28,
-      "divine": 0.14,
+      "chaos": 16,
+      "divine": 0.08,
+      "variant": null,
+      "source": "UniqueArmour"
+    },
+    "atziri's acuity": {
+      "chaos": 380.8,
+      "divine": 1.98,
       "variant": null,
       "source": "UniqueArmour"
     },
     "servant of decay": {
-      "chaos": 10.4,
-      "divine": 0.05,
+      "chaos": 14,
+      "divine": 0.07,
       "variant": null,
       "source": "UniqueArmour"
     },
     "atziri's splendour": {
-      "chaos": 14,
+      "chaos": 13.6,
       "divine": 0.07,
-      "variant": "Evasion",
+      "variant": "Armour",
       "source": "UniqueArmour"
     },
     "seven teachings": {
-      "chaos": 11,
+      "chaos": 11.64,
       "divine": 0.06,
       "variant": null,
       "source": "UniqueArmour"
     },
     "soul ascension": {
-      "chaos": 191.5,
-      "divine": 0.96,
+      "chaos": 181,
+      "divine": 0.94,
       "variant": null,
       "source": "UniqueArmour"
     },
     "shaper's touch": {
-      "chaos": 140,
-      "divine": 0.7,
+      "chaos": 100,
+      "divine": 0.52,
       "variant": null,
       "source": "UniqueArmour"
     },
     "pragmatism": {
-      "chaos": 2,
+      "chaos": 1,
       "divine": 0.01,
-      "variant": null,
-      "source": "UniqueArmour"
-    },
-    "entropic devastation": {
-      "chaos": 59.4,
-      "divine": 0.3,
       "variant": null,
       "source": "UniqueArmour"
     },
     "annihilation's approach": {
       "chaos": 50,
-      "divine": 0.25,
+      "divine": 0.26,
       "variant": null,
       "source": "UniqueArmour"
     },
-    "indigon": {
-      "chaos": 39,
-      "divine": 0.2,
+    "entropic devastation": {
+      "chaos": 44,
+      "divine": 0.23,
       "variant": null,
       "source": "UniqueArmour"
     },
     "crown of the inward eye": {
-      "chaos": 30,
-      "divine": 0.15,
+      "chaos": 35,
+      "divine": 0.18,
+      "variant": null,
+      "source": "UniqueArmour"
+    },
+    "indigon": {
+      "chaos": 32.5,
+      "divine": 0.17,
       "variant": null,
       "source": "UniqueArmour"
     },
     "hands of the high templar": {
-      "chaos": 28,
-      "divine": 0.14,
-      "variant": null,
-      "source": "UniqueArmour"
-    },
-    "the dark monarch": {
-      "chaos": 28,
-      "divine": 0.14,
+      "chaos": 25,
+      "divine": 0.13,
       "variant": null,
       "source": "UniqueArmour"
     },
     "echoes of creation": {
+      "chaos": 25,
+      "divine": 0.13,
+      "variant": null,
+      "source": "UniqueArmour"
+    },
+    "the dark monarch": {
+      "chaos": 25,
+      "divine": 0.13,
+      "variant": null,
+      "source": "UniqueArmour"
+    },
+    "atziri's reflection": {
       "chaos": 20,
       "divine": 0.1,
       "variant": null,
       "source": "UniqueArmour"
     },
     "the hallowed monarch": {
-      "chaos": 20,
-      "divine": 0.1,
-      "variant": null,
-      "source": "UniqueArmour"
-    },
-    "legacy of fury": {
-      "chaos": 15.9,
-      "divine": 0.08,
-      "variant": null,
-      "source": "UniqueArmour"
-    },
-    "hale negator": {
       "chaos": 15,
       "divine": 0.08,
       "variant": null,
@@ -301,9 +295,9 @@
       "variant": null,
       "source": "UniqueArmour"
     },
-    "atziri's reflection": {
-      "chaos": 12.4,
-      "divine": 0.06,
+    "the devourer of minds": {
+      "chaos": 14,
+      "divine": 0.07,
       "variant": null,
       "source": "UniqueArmour"
     },
@@ -313,15 +307,27 @@
       "variant": null,
       "source": "UniqueArmour"
     },
-    "viridi's veil": {
+    "hale negator": {
       "chaos": 10,
       "divine": 0.05,
       "variant": null,
       "source": "UniqueArmour"
     },
-    "the devourer of minds": {
-      "chaos": 8.3,
+    "legacy of fury": {
+      "chaos": 10,
+      "divine": 0.05,
+      "variant": null,
+      "source": "UniqueArmour"
+    },
+    "viridi's veil": {
+      "chaos": 8,
       "divine": 0.04,
+      "variant": null,
+      "source": "UniqueArmour"
+    },
+    "ravenous passion": {
+      "chaos": 6.2,
+      "divine": 0.03,
       "variant": null,
       "source": "UniqueArmour"
     },
@@ -350,18 +356,12 @@
       "source": "UniqueArmour"
     },
     "bitter instinct": {
-      "chaos": 4.8,
+      "chaos": 4.3,
       "divine": 0.02,
       "variant": null,
       "source": "UniqueArmour"
     },
     "dawnbreaker": {
-      "chaos": 4,
-      "divine": 0.02,
-      "variant": null,
-      "source": "UniqueArmour"
-    },
-    "ravenous passion": {
       "chaos": 4,
       "divine": 0.02,
       "variant": null,
@@ -379,15 +379,15 @@
       "variant": null,
       "source": "UniqueArmour"
     },
-    "refuge in isolation": {
+    "the caged mammoth": {
       "chaos": 3,
       "divine": 0.02,
       "variant": null,
       "source": "UniqueArmour"
     },
-    "atziri's step": {
-      "chaos": 2,
-      "divine": 0.01,
+    "refuge in isolation": {
+      "chaos": 3,
+      "divine": 0.02,
       "variant": null,
       "source": "UniqueArmour"
     },
@@ -403,8 +403,8 @@
       "variant": null,
       "source": "UniqueArmour"
     },
-    "the caged mammoth": {
-      "chaos": 2,
+    "atziri's step": {
+      "chaos": 1,
       "divine": 0.01,
       "variant": null,
       "source": "UniqueArmour"
@@ -416,134 +416,134 @@
       "source": "UniqueArmour"
     },
     "nimis": {
-      "chaos": 27774,
-      "divine": 139.5,
+      "chaos": 26894,
+      "divine": 140,
       "variant": null,
       "source": "UniqueAccessory"
     },
     "uzaza's valley": {
-      "chaos": 9955,
+      "chaos": 9605,
       "divine": 50,
       "variant": null,
       "source": "UniqueAccessory"
     },
     "uzaza's meadow": {
-      "chaos": 1672,
-      "divine": 8.4,
-      "variant": null,
-      "source": "UniqueAccessory"
-    },
-    "enmity's embrace": {
-      "chaos": 1394,
-      "divine": 7,
-      "variant": null,
-      "source": "UniqueAccessory"
-    },
-    "uzaza's mountain": {
-      "chaos": 796.4,
-      "divine": 4,
+      "chaos": 960.5,
+      "divine": 5,
       "variant": null,
       "source": "UniqueAccessory"
     },
     "putembo's mountain": {
-      "chaos": 796.4,
-      "divine": 4,
+      "chaos": 960.5,
+      "divine": 5,
+      "variant": null,
+      "source": "UniqueAccessory"
+    },
+    "enmity's embrace": {
+      "chaos": 960.5,
+      "divine": 5,
+      "variant": null,
+      "source": "UniqueAccessory"
+    },
+    "uzaza's mountain": {
+      "chaos": 576.3,
+      "divine": 3,
       "variant": null,
       "source": "UniqueAccessory"
     },
     "the tides of time": {
-      "chaos": 597.3,
+      "chaos": 576.3,
       "divine": 3,
       "variant": null,
       "source": "UniqueAccessory"
     },
     "whispers of infinity": {
-      "chaos": 199.1,
+      "chaos": 192.1,
       "divine": 1,
       "variant": null,
       "source": "UniqueAccessory"
     },
     "ahkeli's meadow": {
-      "chaos": 135,
-      "divine": 0.68,
-      "variant": null,
-      "source": "UniqueAccessory"
-    },
-    "coiling whisper": {
-      "chaos": 100,
-      "divine": 0.5,
+      "chaos": 155,
+      "divine": 0.81,
       "variant": null,
       "source": "UniqueAccessory"
     },
     "zana's ingenuity": {
-      "chaos": 89.8,
-      "divine": 0.45,
+      "chaos": 100,
+      "divine": 0.52,
       "variant": null,
       "source": "UniqueAccessory"
     },
     "putembo's valley": {
-      "chaos": 67.7,
-      "divine": 0.34,
+      "chaos": 90,
+      "divine": 0.47,
       "variant": null,
       "source": "UniqueAccessory"
     },
-    "crystallised omniscience": {
-      "chaos": 50,
-      "divine": 0.25,
-      "variant": null,
-      "source": "UniqueAccessory"
-    },
-    "woespike": {
-      "chaos": 50,
-      "divine": 0.25,
-      "variant": null,
-      "source": "UniqueAccessory"
-    },
-    "venarius' astrolabe": {
-      "chaos": 47,
-      "divine": 0.24,
-      "variant": null,
-      "source": "UniqueAccessory"
-    },
-    "curio of consumption": {
-      "chaos": 40,
-      "divine": 0.2,
+    "coiling whisper": {
+      "chaos": 85.7,
+      "divine": 0.45,
       "variant": null,
       "source": "UniqueAccessory"
     },
     "ahkeli's valley": {
-      "chaos": 35,
-      "divine": 0.18,
+      "chaos": 50,
+      "divine": 0.26,
+      "variant": null,
+      "source": "UniqueAccessory"
+    },
+    "putembo's meadow": {
+      "chaos": 45,
+      "divine": 0.23,
+      "variant": null,
+      "source": "UniqueAccessory"
+    },
+    "woespike": {
+      "chaos": 44.5,
+      "divine": 0.23,
+      "variant": null,
+      "source": "UniqueAccessory"
+    },
+    "venarius' astrolabe": {
+      "chaos": 40,
+      "divine": 0.21,
+      "variant": null,
+      "source": "UniqueAccessory"
+    },
+    "curio of consumption": {
+      "chaos": 30.6,
+      "divine": 0.16,
       "variant": null,
       "source": "UniqueAccessory"
     },
     "ashes of the stars": {
       "chaos": 30,
+      "divine": 0.16,
+      "variant": null,
+      "source": "UniqueAccessory"
+    },
+    "crystallised omniscience": {
+      "chaos": 28.4,
       "divine": 0.15,
       "variant": null,
       "source": "UniqueAccessory"
     },
-    "putembo's meadow": {
-      "chaos": 29.7,
+    "curio of decay": {
+      "chaos": 28,
       "divine": 0.15,
       "variant": null,
       "source": "UniqueAccessory"
     },
     "impresence": {
-      "chaos": 26.5,
+      "chaos": 25,
       "divine": 0.13,
       "variant": "Chaos",
       "source": "UniqueAccessory"
     },
-    "curio of decay": {
-      "chaos": 24.8,
-      "divine": 0.12,
-      "variant": null,
-      "source": "UniqueAccessory"
-    },
     "curio of absorption": {
-      "chaos": 22.2,
-      "divine": 0.11,
+      "chaos": 16.2,
+      "divine": 0.08,
       "variant": null,
       "source": "UniqueAccessory"
     },
@@ -553,15 +553,15 @@
       "variant": null,
       "source": "UniqueAccessory"
     },
-    "arn's anguish": {
+    "the arkhon's tools": {
       "chaos": 12,
       "divine": 0.06,
       "variant": null,
       "source": "UniqueAccessory"
     },
-    "the arkhon's tools": {
-      "chaos": 12,
-      "divine": 0.06,
+    "ahkeli's mountain": {
+      "chaos": 10,
+      "divine": 0.05,
       "variant": null,
       "source": "UniqueAccessory"
     },
@@ -571,21 +571,15 @@
       "variant": null,
       "source": "UniqueAccessory"
     },
-    "circle of ambition": {
+    "arn's anguish": {
       "chaos": 10,
       "divine": 0.05,
       "variant": null,
       "source": "UniqueAccessory"
     },
-    "ahkeli's mountain": {
-      "chaos": 9,
+    "circle of ambition": {
+      "chaos": 10,
       "divine": 0.05,
-      "variant": null,
-      "source": "UniqueAccessory"
-    },
-    "mark of the shaper": {
-      "chaos": 5,
-      "divine": 0.03,
       "variant": null,
       "source": "UniqueAccessory"
     },
@@ -607,12 +601,6 @@
       "variant": null,
       "source": "UniqueAccessory"
     },
-    "haunting memories": {
-      "chaos": 4.4,
-      "divine": 0.02,
-      "variant": null,
-      "source": "UniqueAccessory"
-    },
     "mark of the elder": {
       "chaos": 4,
       "divine": 0.02,
@@ -625,13 +613,19 @@
       "variant": null,
       "source": "UniqueAccessory"
     },
-    "olesya's delight": {
-      "chaos": 3.4,
+    "haunting memories": {
+      "chaos": 3.2,
       "divine": 0.02,
       "variant": null,
       "source": "UniqueAccessory"
     },
     "cyclopean coil": {
+      "chaos": 3,
+      "divine": 0.02,
+      "variant": null,
+      "source": "UniqueAccessory"
+    },
+    "mark of the shaper": {
       "chaos": 3,
       "divine": 0.02,
       "variant": null,
@@ -643,7 +637,7 @@
       "variant": null,
       "source": "UniqueAccessory"
     },
-    "the untouched soul": {
+    "olesya's delight": {
       "chaos": 3,
       "divine": 0.02,
       "variant": null,
@@ -667,69 +661,75 @@
       "variant": null,
       "source": "UniqueAccessory"
     },
+    "the untouched soul": {
+      "chaos": 2,
+      "divine": 0.01,
+      "variant": null,
+      "source": "UniqueAccessory"
+    },
     "rational doctrine": {
-      "chaos": 1593,
+      "chaos": 1537,
       "divine": 8,
       "variant": null,
       "source": "UniqueJewel"
     },
     "melding of the flesh": {
-      "chaos": 1394,
+      "chaos": 1345,
       "divine": 7,
       "variant": null,
       "source": "UniqueJewel"
     },
     "sublime vision": {
-      "chaos": 199.1,
+      "chaos": 192.1,
       "divine": 1,
       "variant": null,
       "source": "UniqueJewel"
     },
     "dissolution of the flesh": {
-      "chaos": 145.4,
-      "divine": 0.73,
+      "chaos": 133,
+      "divine": 0.69,
       "variant": null,
       "source": "UniqueJewel"
     },
     "forbidden flesh": {
-      "chaos": 92,
-      "divine": 0.46,
-      "variant": null,
-      "source": "UniqueJewel"
-    },
-    "forbidden flame": {
-      "chaos": 83,
-      "divine": 0.42,
-      "variant": null,
-      "source": "UniqueJewel"
-    },
-    "curiosity": {
-      "chaos": 72.8,
-      "divine": 0.37,
-      "variant": null,
-      "source": "UniqueJewel"
-    },
-    "watcher's eye": {
-      "chaos": 72.5,
+      "chaos": 70,
       "divine": 0.36,
       "variant": null,
       "source": "UniqueJewel"
     },
+    "forbidden flame": {
+      "chaos": 61,
+      "divine": 0.32,
+      "variant": null,
+      "source": "UniqueJewel"
+    },
+    "curiosity": {
+      "chaos": 49.8,
+      "divine": 0.26,
+      "variant": null,
+      "source": "UniqueJewel"
+    },
+    "watcher's eye": {
+      "chaos": 25.5,
+      "divine": 0.13,
+      "variant": null,
+      "source": "UniqueJewel"
+    },
     "thread of hope": {
-      "chaos": 20,
-      "divine": 0.1,
+      "chaos": 24.9,
+      "divine": 0.13,
       "variant": null,
       "source": "UniqueJewel"
     },
     "beauty": {
-      "chaos": 20,
+      "chaos": 19,
       "divine": 0.1,
       "variant": null,
       "source": "UniqueJewel"
     },
     "impossible escape": {
-      "chaos": 16.5,
-      "divine": 0.08,
+      "chaos": 12.2,
+      "divine": 0.06,
       "variant": null,
       "source": "UniqueJewel"
     },
@@ -746,38 +746,32 @@
       "source": "UniqueJewel"
     },
     "progenesis": {
-      "chaos": 25704,
-      "divine": 129.1,
+      "chaos": 24973,
+      "divine": 130,
       "variant": null,
       "source": "UniqueFlask"
     },
     "wine of the prophet": {
-      "chaos": 24888,
-      "divine": 125,
+      "chaos": 24397,
+      "divine": 127,
       "variant": null,
       "source": "UniqueFlask"
     },
     "bottled faith": {
-      "chaos": 4320,
-      "divine": 21.7,
+      "chaos": 4034,
+      "divine": 21,
       "variant": null,
       "source": "UniqueFlask"
     },
     "dying sun": {
-      "chaos": 796.4,
+      "chaos": 768.4,
       "divine": 4,
       "variant": null,
       "source": "UniqueFlask"
     },
     "oriath's end": {
-      "chaos": 303,
-      "divine": 1.52,
-      "variant": null,
-      "source": "UniqueFlask"
-    },
-    "wellwater phylactery": {
-      "chaos": 3.2,
-      "divine": 0.02,
+      "chaos": 297,
+      "divine": 1.55,
       "variant": null,
       "source": "UniqueFlask"
     },
@@ -787,51 +781,57 @@
       "variant": null,
       "source": "UniqueFlask"
     },
+    "wellwater phylactery": {
+      "chaos": 3,
+      "divine": 0.02,
+      "variant": null,
+      "source": "UniqueFlask"
+    },
     "doryani's machinarium": {
-      "chaos": 120,
-      "divine": 0.6,
+      "chaos": 110,
+      "divine": 0.57,
       "variant": null,
       "source": "UniqueMap"
     },
     "awakened empower support": {
-      "chaos": 2827,
-      "divine": 14.2,
+      "chaos": 2689,
+      "divine": 14,
       "variant": "4c",
       "source": "SkillGem"
     },
     "awakened enlighten support": {
-      "chaos": 35201,
-      "divine": 176.8,
-      "variant": "4",
-      "source": "SkillGem"
-    },
-    "greater spell echo support": {
-      "chaos": 8362,
-      "divine": 42,
-      "variant": "3/20c",
-      "source": "SkillGem"
-    },
-    "eclipse support": {
-      "chaos": 7964,
-      "divine": 40,
-      "variant": "1",
+      "chaos": 3746,
+      "divine": 19.5,
+      "variant": "4c",
       "source": "SkillGem"
     },
     "awakened enhance support": {
-      "chaos": 1195,
+      "chaos": 1153,
       "divine": 6,
       "variant": "4c",
       "source": "SkillGem"
     },
+    "greater spell echo support": {
+      "chaos": 8894,
+      "divine": 46.3,
+      "variant": "1",
+      "source": "SkillGem"
+    },
+    "eclipse support": {
+      "chaos": 5283,
+      "divine": 27.5,
+      "variant": "3/20c",
+      "source": "SkillGem"
+    },
     "congregation support": {
-      "chaos": 1593,
-      "divine": 8,
+      "chaos": 1902,
+      "divine": 9.9,
       "variant": "1",
       "source": "SkillGem"
     },
     "frostmage support": {
-      "chaos": 70,
-      "divine": 0.35,
+      "chaos": 60.8,
+      "divine": 0.32,
       "variant": "3/20c",
       "source": "SkillGem"
     },
@@ -847,21 +847,21 @@
       "variant": "1",
       "source": "SkillGem"
     },
-    "invert the rules support": {
-      "chaos": 40,
-      "divine": 0.2,
-      "variant": "1",
-      "source": "SkillGem"
-    },
     "vaal sacrifice support": {
-      "chaos": 186.2,
-      "divine": 0.94,
+      "chaos": 38,
+      "divine": 0.2,
       "variant": "1c",
       "source": "SkillGem"
     },
+    "invert the rules support": {
+      "chaos": 45,
+      "divine": 0.23,
+      "variant": "1",
+      "source": "SkillGem"
+    },
     "annihilation support": {
-      "chaos": 14,
-      "divine": 0.07,
+      "chaos": 8.1,
+      "divine": 0.04,
       "variant": "1",
       "source": "SkillGem"
     },
@@ -872,27 +872,27 @@
       "source": "SkillGem"
     },
     "eldritch blasphemy support": {
-      "chaos": 7,
+      "chaos": 8,
       "divine": 0.04,
       "variant": "1",
       "source": "SkillGem"
     },
     "greater devour support": {
-      "chaos": 3,
-      "divine": 0.02,
+      "chaos": 2.7,
+      "divine": 0.01,
       "variant": "1",
       "source": "SkillGem"
     },
     "hexpass support": {
-      "chaos": 180,
-      "divine": 0.9,
+      "chaos": 151.5,
+      "divine": 0.79,
       "variant": "3/20c",
       "source": "SkillGem"
     },
     "overheat support": {
-      "chaos": 18,
-      "divine": 0.09,
-      "variant": "3/20c",
+      "chaos": 1,
+      "divine": 0.01,
+      "variant": "1",
       "source": "SkillGem"
     },
     "greater kinetic instability support": {
@@ -908,127 +908,121 @@
       "source": "SkillGem"
     },
     "visceral reliquary key": {
-      "chaos": 1926,
-      "divine": null,
-      "variant": null,
-      "source": "Fragment"
-    },
-    "forgotten reliquary key": {
-      "chaos": 434.2,
+      "chaos": 1440,
       "divine": null,
       "variant": null,
       "source": "Fragment"
     },
     "awakener's orb": {
-      "chaos": 538.3,
+      "chaos": 534.9,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "elder's exalted orb": {
-      "chaos": 15.51,
+      "chaos": 14.23,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "eldritch chaos orb": {
-      "chaos": 41.31,
+      "chaos": 37.2,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "eldritch exalted orb": {
-      "chaos": 7.34,
+      "chaos": 3.67,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "eldritch orb of annulment": {
-      "chaos": 35.53,
+      "chaos": 30.75,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "exceptional eldritch ichor": {
-      "chaos": 237.3,
+      "chaos": 187,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "orb of conflict": {
-      "chaos": 391.2,
+      "chaos": 355.5,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "orb of remembrance": {
-      "chaos": 140.5,
+      "chaos": 161.2,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "orb of unravelling": {
-      "chaos": 11.08,
+      "chaos": 12.26,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "shaper's exalted orb": {
-      "chaos": 24.13,
-      "divine": null,
-      "variant": null,
-      "source": "exchange:Currency"
-    },
-    "soul core of finesse": {
-      "chaos": 3278,
+      "chaos": 20.41,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "soul core of instability": {
-      "chaos": 1157,
+      "chaos": 959.2,
+      "divine": null,
+      "variant": null,
+      "source": "exchange:Currency"
+    },
+    "soul core of finesse": {
+      "chaos": 2793,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "soul core of might": {
-      "chaos": 2466,
+      "chaos": 3359,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "exceptional eldritch ember": {
-      "chaos": 185.1,
+      "chaos": 165.2,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "orb of dominance": {
-      "chaos": 744.9,
+      "chaos": 726.9,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "soul core of intellect": {
-      "chaos": 3288,
+      "chaos": 3155,
       "divine": null,
       "variant": null,
       "source": "exchange:Currency"
     },
     "royal visage": {
-      "chaos": 197.9,
+      "chaos": 213.6,
       "divine": null,
       "variant": null,
       "source": "exchange:Fragment"
     },
     "zorath's eye of the inevitable": {
-      "chaos": 910.1,
+      "chaos": 949.2,
       "divine": null,
       "variant": null,
       "source": "exchange:Fragment"
     },
     "a fate worse than death": {
-      "chaos": 11.5,
+      "chaos": 5,
       "divine": null,
       "variant": null,
       "source": "exchange:DivinationCard"
@@ -1039,14 +1033,20 @@
       "variant": null,
       "source": "exchange:DivinationCard"
     },
+    "desecrated virtue": {
+      "chaos": 110,
+      "divine": null,
+      "variant": null,
+      "source": "exchange:DivinationCard"
+    },
     "luminous trove": {
-      "chaos": 556,
+      "chaos": 438.1,
       "divine": null,
       "variant": null,
       "source": "exchange:DivinationCard"
     },
     "the endless darkness": {
-      "chaos": 21,
+      "chaos": 60,
       "divine": null,
       "variant": null,
       "source": "exchange:DivinationCard"
@@ -1058,25 +1058,25 @@
       "source": "exchange:DivinationCard"
     },
     "misery in darkness": {
-      "chaos": 12,
+      "chaos": 26.5,
       "divine": null,
       "variant": null,
       "source": "exchange:DivinationCard"
     },
     "monochrome": {
-      "chaos": 49.56,
+      "chaos": 46.11,
       "divine": null,
       "variant": null,
       "source": "exchange:DivinationCard"
     },
     "the hook": {
-      "chaos": 27.14,
+      "chaos": 37.35,
       "divine": null,
       "variant": null,
       "source": "exchange:DivinationCard"
     },
     "the price of devotion": {
-      "chaos": 10114,
+      "chaos": 8559,
       "divine": null,
       "variant": null,
       "source": "exchange:DivinationCard"
