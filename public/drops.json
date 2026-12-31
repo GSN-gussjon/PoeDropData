@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T14:18:32.543Z",
+  "generatedAt": "2026-12-31T14:29:08.555Z",
   "source": {
     "name": "poewiki.net",
     "url": "https://www.poewiki.net/",
@@ -2650,7 +2650,7 @@
                   "chance": null,
                   "type": "unique",
                   "iconUrl": "https://www.poewiki.net/images/2/2a/Mask_of_the_Tribunal_inventory_icon.png",
-                  "note": "44%3.30, 34%3.28",
+                  "note": "42%3.30, 34%3.28",
                   "children": []
                 },
                 {
@@ -2658,7 +2658,7 @@
                   "chance": null,
                   "type": "unique",
                   "iconUrl": "https://www.poewiki.net/images/f/f9/Nebulis_inventory_icon.png",
-                  "note": "30%3.30, 34%3.28",
+                  "note": "31%3.30, 34%3.28",
                   "children": []
                 },
                 {
@@ -2666,7 +2666,7 @@
                   "chance": null,
                   "type": "unique",
                   "iconUrl": "https://www.poewiki.net/images/5/55/Circle_of_Ambition_inventory_icon.png",
-                  "note": "15%3.30, 19%3.28",
+                  "note": "16%3.30, 19%3.28",
                   "children": []
                 },
                 {
@@ -2674,7 +2674,7 @@
                   "chance": null,
                   "type": "unique",
                   "iconUrl": "https://www.poewiki.net/images/1/17/Rational_Doctrine_inventory_icon.png",
-                  "note": "8%3.30, 5%3.28",
+                  "note": "7%3.30, 5%3.28",
                   "children": []
                 },
                 {
@@ -2682,7 +2682,7 @@
                   "chance": null,
                   "type": "unique",
                   "iconUrl": "https://www.poewiki.net/images/a/a2/The_Apostate_inventory_icon.png",
-                  "note": "3%3.30, 8%3.28",
+                  "note": "4%3.30, 8%3.28",
                   "children": []
                 }
               ]
